@@ -20,10 +20,10 @@ Software Bill of Materials (CycloneDX 1.6) and vulnerability scan results for En
 <!-- auto:latest -->
 | App | Run date | Commit | Components | Critical / High / Medium / Low | Folder |
 |---|---|---|---|---|---|
-| DeckTrail | 2026-12-04 03:58 UTC | `b0d5b0c` | 180 | 0 / 0 / 3 / 0 | `DeckTrail/2026-12-04_b0d5b0c_47263030873` |
-| One Pitch | 2026-12-04 03:47 UTC | `22b62bf` | 115 | 0 / 0 / 3 / 0 | `One Pitch/2026-12-04_22b62bf_47261709152` |
-| GH Notepad | 2026-12-04 03:54 UTC | `eeda187` | 0 | 0 / 0 / 0 / 0 | `GH Notepad/2026-12-04_eeda187_47262552836` |
-| Deal Room | 2026-12-04 04:06 UTC | `10bdbaa` | 359 | 1 / 5 / 0 / 0 | `Deal Room/2026-12-04_10bdbaa_47263989769` |
+| DeckTrail | 2026-12-05 11:36 UTC | `b0d5b0c` | 180 | 0 / 0 / 3 / 0 | `DeckTrail/2026-12-05_b0d5b0c_47515324373` |
+| One Pitch | 2026-12-05 11:23 UTC | `22b62bf` | 115 | 0 / 0 / 3 / 0 | `One Pitch/2026-12-05_22b62bf_47514188672` |
+| GH Notepad | 2026-12-05 11:30 UTC | `eeda187` | 0 | 0 / 0 / 0 / 0 | `GH Notepad/2026-12-05_eeda187_47514744848` |
+| Deal Room | 2026-12-05 11:44 UTC | `10bdbaa` | 359 | 1 / 9 / 1 / 0 | `Deal Room/2026-12-05_10bdbaa_47515963931` |
 <!-- /auto:latest -->
 
 ## Notes
@@ -46,6 +46,7 @@ GitHub: `kins299/EC-VDR`
 
 | Run date | Commit | Components | C / H / M / L | SBOM SHA-256 | Run ID | Folder |
 |---|---|---|---|---|---|---|
+| 2026-12-05 11:36 UTC | `b0d5b0c` | 180 | 0 / 0 / 3 / 0 | `4642d2ad9dd7f51bc628522cd54002323a20ed66a95cda1d0ca3a573ff775a6b` | 47515324373 | `DeckTrail/2026-12-05_b0d5b0c_47515324373` |
 | 2026-12-04 03:58 UTC | `b0d5b0c` | 180 | 0 / 0 / 3 / 0 | `1b35ae4b9ecafc980cbd24e82288e4b696b53aeb5766fcf2950553bf0df4705b` | 47263030873 | `DeckTrail/2026-12-04_b0d5b0c_47263030873` |
 | 2026-12-03 01:46 UTC | `b0d5b0c` | 180 | 0 / 0 / 3 / 0 | `96b85d457248e37e024b730fc71653663652966eb51a57085a5b364b92028261` | 47014234413 | `DeckTrail/2026-12-03_b0d5b0c_47014234413` |
 | 2026-12-02 05:03 UTC | `b0d5b0c` | 180 | 0 / 0 / 3 / 0 | `7f9357670f654659ec317356d053770dd0d0947c0dbde1b1413431faf5d0d994` | 46814303350 | `DeckTrail/2026-12-02_b0d5b0c_46814303350` |
@@ -87,6 +88,7 @@ GitHub: `kins299/One-Pitch`
 
 | Run date | Commit | Components | C / H / M / L | SBOM SHA-256 | Run ID | Folder |
 |---|---|---|---|---|---|---|
+| 2026-12-05 11:23 UTC | `22b62bf` | 115 | 0 / 0 / 3 / 0 | `f3921f62e2ca6e2b2a42354491ce639a92e69edf069f6845c6575cbf34c021f0` | 47514188672 | `One Pitch/2026-12-05_22b62bf_47514188672` |
 | 2026-12-04 03:47 UTC | `22b62bf` | 115 | 0 / 0 / 3 / 0 | `2d8829991358ac95a6adbb6d9c2f07b4d898b4e938b07dcbdd725c37931c549e` | 47261709152 | `One Pitch/2026-12-04_22b62bf_47261709152` |
 | 2026-12-03 01:23 UTC | `22b62bf` | 115 | 0 / 0 / 3 / 0 | `a1d6106845caaef3ef1750fd50ee7b83a466d3842bfcdb3d3dda479a45e0effa` | 47011092675 | `One Pitch/2026-12-03_22b62bf_47011092675` |
 | 2026-12-01 20:13 UTC | `22b62bf` | 115 | 0 / 0 / 3 / 0 | `e071e42c4b9a96619f31e28142c05671ab9a09aee9fd5165131ff01cf66d4cf4` | 46735193387 | `One Pitch/2026-12-01_22b62bf_46735193387` |
@@ -126,6 +128,7 @@ GitHub: `kins299/Self-hosted-ai-note-taker`
 
 | Run date | Commit | Components | C / H / M / L | SBOM SHA-256 | Run ID | Folder |
 |---|---|---|---|---|---|---|
+| 2026-12-05 11:30 UTC | `eeda187` | 0 | 0 / 0 / 0 / 0 | `70bdec10a9ff7f0869741d3ef6ad018c66472c10e9a5421a8c2d430bb70ecf23` | 47514744848 | `GH Notepad/2026-12-05_eeda187_47514744848` |
 | 2026-12-04 03:54 UTC | `eeda187` | 0 | 0 / 0 / 0 / 0 | `d1c2d08c336412828f43553dca089ef7860c6f26b433252ad4c3cc88d86332fb` | 47262552836 | `GH Notepad/2026-12-04_eeda187_47262552836` |
 | 2026-12-03 01:37 UTC | `eeda187` | 0 | 0 / 0 / 0 / 0 | `384b8de4c364f3cca6c544aa64adbfe2cbd87dc69484cfaf8d8a5cc460873c39` | 47013000483 | `GH Notepad/2026-12-03_eeda187_47013000483` |
 | 2026-12-01 20:26 UTC | `eeda187` | 0 | 0 / 0 / 0 / 0 | `3a26a2df921f0c9857479f1136b82abd67f23eda2b5d84bceac6b50b0d8bb562` | 46737685541 | `GH Notepad/2026-12-01_eeda187_46737685541` |
@@ -163,6 +166,7 @@ GitHub: `kins299/EC-Deal-Room-Latest-05.11.26-`
 
 | Run date | Commit | Components | C / H / M / L | SBOM SHA-256 | Run ID | Folder |
 |---|---|---|---|---|---|---|
+| 2026-12-05 11:44 UTC | `10bdbaa` | 359 | 1 / 9 / 1 / 0 | `afe2bdb851752bad4a586a3dcf03b28da0bc678b06bf376e7dbef73285277376` | 47515963931 | `Deal Room/2026-12-05_10bdbaa_47515963931` |
 | 2026-12-04 04:06 UTC | `10bdbaa` | 359 | 1 / 5 / 0 / 0 | `cac28dc96a620231166ea43190b18e7daacba3d39431731a848a1335f82672b8` | 47263989769 | `Deal Room/2026-12-04_10bdbaa_47263989769` |
 | 2026-12-03 01:59 UTC | `10bdbaa` | 359 | 1 / 5 / 0 / 0 | `f6246c224c2c801e262cafed88d1e9737ad5cfa94ee8665d689b3205c0b75d9b` | 47015983146 | `Deal Room/2026-12-03_10bdbaa_47015983146` |
 | 2026-12-01 20:48 UTC | `10bdbaa` | 359 | 0 / 0 / 0 / 0 | `9dce91c7e798b013946cdea3ecfc56df1de970dc755f6c4541ec26e8fdedd5fe` | 46741821953 | `Deal Room/2026-12-01_10bdbaa_46741821953` |
